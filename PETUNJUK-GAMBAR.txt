@@ -1,0 +1,19 @@
+Gambar yang dipakai website disimpan di folder images:
+logo-dkv.png           Logo jurusan
+lab-dkv-kegiatan.jpeg  Foto kegiatan belajar di lab DKV
+guru-1.jpg             Foto M. Fadli Noor S
+guru-2.jpg             Foto Abdur Rohim
+guru-3.jpg             Foto Andi Hajirah
+guru-4.jpg             Foto Bambang H S.Kom
+pembuat-yusuf.jpeg     Foto Yusuf Abdillah
+pembuat-prawira.jpeg   Foto Prawira Y.P
+pembuat-rafie.jpeg     Foto Rafie Febrian M
+pembuat-waldan-crop.jpeg Foto Waldan R.F (crop wajah penuh)
+pembuat-nael.jpeg      Foto Nael Adla A
+proses-pembuatan.jpg   Dokumentasi proses pembuatan website
+seragam-depan.jpeg     Seragam DKV tampak depan
+seragam-belakang.jpeg  Seragam DKV tampak belakang
+ilustrator.png         Foto pekerjaan ilustrator
+desainer-grafis.png    Foto pekerjaan desainer grafis
+fotografer.png         Foto pekerjaan fotografer
+editor-video.png       Foto pekerjaan editor video
